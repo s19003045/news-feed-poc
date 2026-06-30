@@ -1,0 +1,20 @@
+# --- backend ---
+# SQLite 檔(執行 seed/server 後產生)
+backend/feed.db
+backend/*.db
+backend/*.db-journal
+backend/*.db-wal
+backend/*.db-shm
+
+# 編譯產物
+backend/newsfeed
+backend/backend
+
+# --- frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/*.local
+
+# --- misc ---
+.DS_Store
